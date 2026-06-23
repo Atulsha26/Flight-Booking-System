@@ -1,0 +1,24 @@
+{
+   "development": {
+    "username": "root",
+    "password": "kuldeep",
+    "database": "Flights",
+    "host": "192.168.1.254",
+    "port": 3307,
+    "dialect": "mysql"
+  },
+  "test": {
+    "username": "root",
+    "password": "kuldeep",
+    "database": "Flights",
+    "host": "mysql-db",
+    "dialect": "mysql"
+  },
+  "production": {
+    "username": "root",
+    "password": null,
+    "database": "database_production",
+    "host": "127.0.0.1",
+    "dialect": "mysql"
+  }
+}
